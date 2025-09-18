@@ -30,7 +30,7 @@ It provides an **easy-to-use interface** for fitness enthusiasts and uses **Rapi
 ## ⚙️ Installation & Setup
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Sabi0603/fitflex.git
+   git clone https://github.com/janani251106/fitflex.git
    cd fitflex
 
 
